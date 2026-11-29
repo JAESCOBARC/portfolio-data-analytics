@@ -8,7 +8,7 @@ Todo lo que se cree o modifique en este proyecto — página nueva, sección nue
 
 ### 1. SEO — Ser rastreado → indexado → posicionado
 - `<title>` único y descriptivo, meta description ≤160 caracteres, canonical, hreflang (es/en/x-default) en toda página nueva.
-- La página se da de alta en `scripts/generar_sitemap.py` (lista `PAGINAS`) y queda enlazada desde al menos un punto del sitio — nunca una página huérfana. Verificar con `.claude/skills/enlaces/scripts/extract_links.py` (`broken_targets` debe salir `[]`).
+- La página se da de alta en `scripts/generar_sitemap.py` (lista `PAGINAS`) y queda enlazada desde al menos un punto del sitio — nunca una página huérfana. Verificar con la skill global `anthropic-skills:enlaces` (`/enlaces`, config ya en `.claude/enlaces.config.json`) — `broken_targets` debe salir `[]` y 0 páginas huérfanas. No existe una skill local de enlaces en este repo: se eliminó, se usa solo la global.
 - Jerarquía de encabezados correcta: un único `<h1>`, `<h2>`/`<h3>` en orden lógico (no `<span>` disfrazando un título real).
 - Enlazado interno con anchor text descriptivo, no genérico.
 
