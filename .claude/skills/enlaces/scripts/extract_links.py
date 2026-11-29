@@ -16,7 +16,7 @@ Salida (JSON):
   ],
   "edges": [["source.html", "target.html"], ...],      # únicos, con peso SEO
   "edges_all": [["source.html", "target.html"], ...],  # incluye legales, sin dedupe por página (para cifras)
-  "legal_pages": [],                                   # este sitio no tiene páginas legales todavía
+  "legal_pages": ["aviso-legal/index.html", ...],      # excluidas del grafo SEO (ruido de footer)
   "broken_targets": ["plantillas/"],  # hrefs enlazados que no resuelven a un archivo real
   "redirect_pages": []                # detectadas por <meta http-equiv="refresh"> o
                                        # window.location.replace
@@ -41,10 +41,14 @@ ASSET_EXTS = {
     '.jpg', '.JPG'
 }
 SKIP_SCHEMES = ('mailto:', 'tel:', 'javascript:', '#')
-# Este sitio no tiene páginas legales (aviso-legal.html/politica-privacidad.html)
-# todavía. Si las añades más adelante, súmalas aquí para que el grafo SEO no
-# las cuente como ruido de footer en todas las páginas.
-LEGAL_PAGES = set()
+# Páginas legales: enlazadas desde el footer de todas las páginas, así que
+# se excluyen del grafo con peso SEO (ruido) pero se reportan aparte.
+LEGAL_PAGES = {
+    'aviso-legal/index.html',
+    'privacidad/index.html',
+    'en/legal-notice/index.html',
+    'en/privacy-policy/index.html',
+}
 
 
 def find_html_files(root: Path):
