@@ -127,9 +127,15 @@
         "servicios/marketing-digital/creacion-paginas-web/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/marketing-digital/por-que-no-apareces-en-google/index.html"
+        ],
+        "I": [
+          "servicios/marketing-digital/google-ads-vs-seo/index.html"
+        ],
+        "D": [
+          "servicios/marketing-digital/caso-ecommerce-shopping/index.html"
+        ],
         "Ac": [
           "servicios/marketing-digital/creacion-paginas-web/index.html"
         ]
@@ -142,9 +148,15 @@
         "servicios/marketing-digital/campanas-shopping/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/marketing-digital/por-que-no-apareces-en-google/index.html"
+        ],
+        "I": [
+          "servicios/marketing-digital/google-ads-vs-seo/index.html"
+        ],
+        "D": [
+          "servicios/marketing-digital/caso-ecommerce-shopping/index.html"
+        ],
         "Ac": [
           "servicios/marketing-digital/campanas-shopping/index.html"
         ]
@@ -157,9 +169,15 @@
         "servicios/marketing-digital/optimizacion-tecnica-web/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/marketing-digital/por-que-no-apareces-en-google/index.html"
+        ],
+        "I": [
+          "servicios/marketing-digital/google-ads-vs-seo/index.html"
+        ],
+        "D": [
+          "servicios/marketing-digital/caso-ecommerce-shopping/index.html"
+        ],
         "Ac": [
           "servicios/marketing-digital/optimizacion-tecnica-web/index.html"
         ]
@@ -172,9 +190,15 @@
         "servicios/marketing-digital/seo-local/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/marketing-digital/por-que-no-apareces-en-google/index.html"
+        ],
+        "I": [
+          "servicios/marketing-digital/google-ads-vs-seo/index.html"
+        ],
+        "D": [
+          "servicios/marketing-digital/caso-ecommerce-shopping/index.html"
+        ],
         "Ac": [
           "servicios/marketing-digital/seo-local/index.html"
         ]
@@ -187,9 +211,15 @@
         "servicios/aplicaciones-y-plantillas/apps-inventario/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/aplicaciones-y-plantillas/por-que-automatizar-tu-negocio/index.html"
+        ],
+        "I": [
+          "servicios/aplicaciones-y-plantillas/appsheet-vs-excel/index.html"
+        ],
+        "D": [
+          "portfolio/control-piscinas/index.html"
+        ],
         "Ac": [
           "servicios/aplicaciones-y-plantillas/apps-inventario/index.html"
         ]
@@ -202,9 +232,15 @@
         "servicios/aplicaciones-y-plantillas/app-facturacion/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/aplicaciones-y-plantillas/por-que-automatizar-tu-negocio/index.html"
+        ],
+        "I": [
+          "servicios/aplicaciones-y-plantillas/appsheet-vs-excel/index.html"
+        ],
+        "D": [
+          "portfolio/control-piscinas/index.html"
+        ],
         "Ac": [
           "servicios/aplicaciones-y-plantillas/app-facturacion/index.html"
         ]
@@ -217,9 +253,15 @@
         "servicios/aplicaciones-y-plantillas/app-plan-negocio/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/aplicaciones-y-plantillas/por-que-automatizar-tu-negocio/index.html"
+        ],
+        "I": [
+          "servicios/aplicaciones-y-plantillas/appsheet-vs-excel/index.html"
+        ],
+        "D": [
+          "portfolio/control-piscinas/index.html"
+        ],
         "Ac": [
           "servicios/aplicaciones-y-plantillas/app-plan-negocio/index.html"
         ]
@@ -232,9 +274,15 @@
         "servicios/aplicaciones-y-plantillas/app-conciliador-bancario/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/aplicaciones-y-plantillas/por-que-automatizar-tu-negocio/index.html"
+        ],
+        "I": [
+          "servicios/aplicaciones-y-plantillas/appsheet-vs-excel/index.html"
+        ],
+        "D": [
+          "portfolio/control-piscinas/index.html"
+        ],
         "Ac": [
           "servicios/aplicaciones-y-plantillas/app-conciliador-bancario/index.html"
         ]
@@ -247,9 +295,15 @@
         "servicios/aplicaciones-y-plantillas/plantillas-excel/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/aplicaciones-y-plantillas/por-que-automatizar-tu-negocio/index.html"
+        ],
+        "I": [
+          "servicios/aplicaciones-y-plantillas/appsheet-vs-excel/index.html"
+        ],
+        "D": [
+          "portfolio/control-piscinas/index.html"
+        ],
         "Ac": [
           "servicios/aplicaciones-y-plantillas/plantillas-excel/index.html"
         ]
@@ -262,9 +316,15 @@
         "servicios/automatizaciones/carruseles-instagram/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/automatizaciones/cuanto-tiempo-pierdes-en-tareas-manuales/index.html"
+        ],
+        "I": [
+          "servicios/automatizaciones/vba-vs-n8n-vs-chatbots/index.html"
+        ],
+        "D": [
+          "servicios/automatizaciones/caso-200-plantillas-automatizaciones/index.html"
+        ],
         "Ac": [
           "servicios/automatizaciones/carruseles-instagram/index.html"
         ]
@@ -277,9 +337,15 @@
         "servicios/automatizaciones/chatbots-whatsapp-ia/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/automatizaciones/cuanto-tiempo-pierdes-en-tareas-manuales/index.html"
+        ],
+        "I": [
+          "servicios/automatizaciones/vba-vs-n8n-vs-chatbots/index.html"
+        ],
+        "D": [
+          "servicios/automatizaciones/caso-200-plantillas-automatizaciones/index.html"
+        ],
         "Ac": [
           "servicios/automatizaciones/chatbots-whatsapp-ia/index.html"
         ]
@@ -292,9 +358,15 @@
         "servicios/automatizaciones/automatizacion-reportes/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/automatizaciones/cuanto-tiempo-pierdes-en-tareas-manuales/index.html"
+        ],
+        "I": [
+          "servicios/automatizaciones/vba-vs-n8n-vs-chatbots/index.html"
+        ],
+        "D": [
+          "servicios/automatizaciones/caso-200-plantillas-automatizaciones/index.html"
+        ],
         "Ac": [
           "servicios/automatizaciones/automatizacion-reportes/index.html"
         ]
@@ -307,9 +379,15 @@
         "servicios/automatizaciones/vba-excel-macros/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/automatizaciones/cuanto-tiempo-pierdes-en-tareas-manuales/index.html"
+        ],
+        "I": [
+          "servicios/automatizaciones/vba-vs-n8n-vs-chatbots/index.html"
+        ],
+        "D": [
+          "servicios/automatizaciones/caso-200-plantillas-automatizaciones/index.html"
+        ],
         "Ac": [
           "servicios/automatizaciones/vba-excel-macros/index.html"
         ]
@@ -322,9 +400,15 @@
         "servicios/automatizaciones/web-scraping/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/automatizaciones/cuanto-tiempo-pierdes-en-tareas-manuales/index.html"
+        ],
+        "I": [
+          "servicios/automatizaciones/vba-vs-n8n-vs-chatbots/index.html"
+        ],
+        "D": [
+          "servicios/automatizaciones/caso-200-plantillas-automatizaciones/index.html"
+        ],
         "Ac": [
           "servicios/automatizaciones/web-scraping/index.html"
         ]
@@ -337,9 +421,15 @@
         "servicios/dashboards-y-business-intelligence/dashboard-de-negocios/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/dashboards-y-business-intelligence/por-que-decides-a-ciegas-sin-dashboard/index.html"
+        ],
+        "I": [
+          "servicios/dashboards-y-business-intelligence/power-bi-vs-tableau-vs-looker-studio/index.html"
+        ],
+        "D": [
+          "portfolio/dream-resort-hotels/index.html"
+        ],
         "Ac": [
           "servicios/dashboards-y-business-intelligence/dashboard-de-negocios/index.html"
         ]
@@ -352,9 +442,15 @@
         "servicios/dashboards-y-business-intelligence/implementacion-data-driven/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/dashboards-y-business-intelligence/por-que-decides-a-ciegas-sin-dashboard/index.html"
+        ],
+        "I": [
+          "servicios/dashboards-y-business-intelligence/power-bi-vs-tableau-vs-looker-studio/index.html"
+        ],
+        "D": [
+          "portfolio/dream-resort-hotels/index.html"
+        ],
         "Ac": [
           "servicios/dashboards-y-business-intelligence/implementacion-data-driven/index.html"
         ]
@@ -367,9 +463,15 @@
         "servicios/dashboards-y-business-intelligence/reporting-marketing-ads/index.html"
       ],
       "stages": {
-        "A": [],
-        "I": [],
-        "D": [],
+        "A": [
+          "servicios/dashboards-y-business-intelligence/por-que-decides-a-ciegas-sin-dashboard/index.html"
+        ],
+        "I": [
+          "servicios/dashboards-y-business-intelligence/power-bi-vs-tableau-vs-looker-studio/index.html"
+        ],
+        "D": [
+          "portfolio/dream-resort-hotels/index.html"
+        ],
         "Ac": [
           "servicios/dashboards-y-business-intelligence/reporting-marketing-ads/index.html"
         ]
