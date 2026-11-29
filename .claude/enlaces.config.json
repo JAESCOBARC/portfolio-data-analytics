@@ -1,0 +1,381 @@
+{
+  "site": {
+    "name": "jhonyescobar.com",
+    "base_url": "https://www.jhonyescobar.com/",
+    "title": "Mapa de Enlaces · jhonyescobar.com"
+  },
+  "exclude": [
+    ".claude/",
+    "node_modules/"
+  ],
+  "legal_pages": [
+    "aviso-legal/index.html",
+    "privacidad/index.html",
+    "en/legal-notice/index.html",
+    "en/privacy-policy/index.html"
+  ],
+  "weak_threshold": 2,
+  "categories": {
+    "home": {
+      "label": "Home",
+      "color": "#0a2e1a",
+      "pages": [
+        "index.html",
+        "en/index.html"
+      ]
+    },
+    "portfolio_hub": {
+      "label": "Portfolio (hub)",
+      "color": "#2f7fb5",
+      "pages": [
+        "portfolio/index.html",
+        "en/portfolio/index.html"
+      ]
+    },
+    "portfolio_case": {
+      "label": "Portfolio (caso)",
+      "color": "#5fa8d9",
+      "pages": [
+        "portfolio/*/index.html",
+        "en/portfolio/*/index.html"
+      ]
+    },
+    "servicios_hub": {
+      "label": "Servicios (hub raíz)",
+      "color": "#c9a84c",
+      "pages": [
+        "servicios/index.html"
+      ]
+    },
+    "servicios_cat_hub": {
+      "label": "Servicios (hub categoría)",
+      "color": "#d9b95c",
+      "pages": [
+        "servicios/*/index.html"
+      ]
+    },
+    "servicios_child": {
+      "label": "Servicios (detalle)",
+      "color": "#8a8f2a",
+      "pages": [
+        "servicios/*/*/index.html"
+      ]
+    },
+    "legal": {
+      "label": "Legal",
+      "color": "#9aa6a0",
+      "pages": [
+        "aviso-legal/index.html",
+        "privacidad/index.html",
+        "en/legal-notice/index.html",
+        "en/privacy-policy/index.html"
+      ]
+    },
+    "redirect": {
+      "label": "Redirección (stub)",
+      "color": "#7a5ea8",
+      "pages": [
+        "proyectos/*.html"
+      ]
+    },
+    "otra": {
+      "label": "Otras",
+      "color": "#b9c2bd",
+      "pages": [
+        "*"
+      ]
+    }
+  },
+  "roles": {
+    "captacion": {
+      "label": "Captación",
+      "color": "#2f7fb5",
+      "pages": [
+        "index.html",
+        "en/index.html"
+      ]
+    },
+    "gancho": {
+      "label": "Gancho (prueba)",
+      "color": "#c9a84c",
+      "pages": [
+        "portfolio/*",
+        "en/portfolio/*"
+      ]
+    },
+    "conversion": {
+      "label": "Conversión",
+      "color": "#d9643a",
+      "pages": [
+        "servicios/*"
+      ]
+    },
+    "ninguno": {
+      "label": "Sin papel",
+      "color": "#b9c2bd",
+      "pages": [
+        "*"
+      ]
+    }
+  },
+  "keywords": {},
+  "funnels": [
+    {
+      "name": "Creación de Páginas Web",
+      "sub": "Marketing Digital",
+      "landing": [
+        "servicios/marketing-digital/creacion-paginas-web/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/marketing-digital/creacion-paginas-web/index.html"
+        ]
+      }
+    },
+    {
+      "name": "Campañas Shopping",
+      "sub": "Marketing Digital",
+      "landing": [
+        "servicios/marketing-digital/campanas-shopping/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/marketing-digital/campanas-shopping/index.html"
+        ]
+      }
+    },
+    {
+      "name": "Optimización Técnica Web",
+      "sub": "Marketing Digital",
+      "landing": [
+        "servicios/marketing-digital/optimizacion-tecnica-web/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/marketing-digital/optimizacion-tecnica-web/index.html"
+        ]
+      }
+    },
+    {
+      "name": "SEO Local",
+      "sub": "Marketing Digital",
+      "landing": [
+        "servicios/marketing-digital/seo-local/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/marketing-digital/seo-local/index.html"
+        ]
+      }
+    },
+    {
+      "name": "Apps de Inventario",
+      "sub": "Aplicaciones y Plantillas",
+      "landing": [
+        "servicios/aplicaciones-y-plantillas/apps-inventario/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/aplicaciones-y-plantillas/apps-inventario/index.html"
+        ]
+      }
+    },
+    {
+      "name": "App de Facturación",
+      "sub": "Aplicaciones y Plantillas",
+      "landing": [
+        "servicios/aplicaciones-y-plantillas/app-facturacion/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/aplicaciones-y-plantillas/app-facturacion/index.html"
+        ]
+      }
+    },
+    {
+      "name": "App Plan de Negocio",
+      "sub": "Aplicaciones y Plantillas",
+      "landing": [
+        "servicios/aplicaciones-y-plantillas/app-plan-negocio/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/aplicaciones-y-plantillas/app-plan-negocio/index.html"
+        ]
+      }
+    },
+    {
+      "name": "App Conciliador Bancario",
+      "sub": "Aplicaciones y Plantillas",
+      "landing": [
+        "servicios/aplicaciones-y-plantillas/app-conciliador-bancario/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/aplicaciones-y-plantillas/app-conciliador-bancario/index.html"
+        ]
+      }
+    },
+    {
+      "name": "Plantillas Excel",
+      "sub": "Aplicaciones y Plantillas",
+      "landing": [
+        "servicios/aplicaciones-y-plantillas/plantillas-excel/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/aplicaciones-y-plantillas/plantillas-excel/index.html"
+        ]
+      }
+    },
+    {
+      "name": "Carruseles Instagram",
+      "sub": "Automatizaciones",
+      "landing": [
+        "servicios/automatizaciones/carruseles-instagram/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/automatizaciones/carruseles-instagram/index.html"
+        ]
+      }
+    },
+    {
+      "name": "Chatbots WhatsApp IA",
+      "sub": "Automatizaciones",
+      "landing": [
+        "servicios/automatizaciones/chatbots-whatsapp-ia/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/automatizaciones/chatbots-whatsapp-ia/index.html"
+        ]
+      }
+    },
+    {
+      "name": "Automatización de Reportes",
+      "sub": "Automatizaciones",
+      "landing": [
+        "servicios/automatizaciones/automatizacion-reportes/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/automatizaciones/automatizacion-reportes/index.html"
+        ]
+      }
+    },
+    {
+      "name": "VBA Excel (Macros)",
+      "sub": "Automatizaciones",
+      "landing": [
+        "servicios/automatizaciones/vba-excel-macros/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/automatizaciones/vba-excel-macros/index.html"
+        ]
+      }
+    },
+    {
+      "name": "Web Scraping",
+      "sub": "Automatizaciones",
+      "landing": [
+        "servicios/automatizaciones/web-scraping/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/automatizaciones/web-scraping/index.html"
+        ]
+      }
+    },
+    {
+      "name": "Dashboard de Negocios",
+      "sub": "Dashboards y BI",
+      "landing": [
+        "servicios/dashboards-y-business-intelligence/dashboard-de-negocios/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/dashboards-y-business-intelligence/dashboard-de-negocios/index.html"
+        ]
+      }
+    },
+    {
+      "name": "Implementación Data Driven",
+      "sub": "Dashboards y BI",
+      "landing": [
+        "servicios/dashboards-y-business-intelligence/implementacion-data-driven/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/dashboards-y-business-intelligence/implementacion-data-driven/index.html"
+        ]
+      }
+    },
+    {
+      "name": "Reporting Marketing ADS",
+      "sub": "Dashboards y BI",
+      "landing": [
+        "servicios/dashboards-y-business-intelligence/reporting-marketing-ads/index.html"
+      ],
+      "stages": {
+        "A": [],
+        "I": [],
+        "D": [],
+        "Ac": [
+          "servicios/dashboards-y-business-intelligence/reporting-marketing-ads/index.html"
+        ]
+      }
+    }
+  ],
+  "transversal": [],
+  "artifact_url": "https://claude.ai/artifact/7T6SP6JRPTehRgRa2Qrxc9"
+}
