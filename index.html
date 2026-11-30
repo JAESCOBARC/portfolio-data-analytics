@@ -269,18 +269,7 @@ h1{font-size:clamp(38px,6vw,68px);font-weight:800;letter-spacing:-0.03em;line-he
 .hero-desc{font-size:16px;color:var(--text-2);line-height:1.6;max-width:520px;margin-bottom:32px}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .hero-actions .btn-ghost::after{content:'→';font-family:var(--font-mono)}
-.hero-trust{grid-column:1;margin-top:-12px;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
-.trust-item{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
-.trust-num{font-family:var(--font-mono);font-variant-numeric:tabular-nums;font-size:28px;font-weight:700;color:var(--text);line-height:1;letter-spacing:-0.02em}
-.trust-label{font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-3)}
-.trust-divider{width:1px;height:36px;background:var(--line-strong)}
-
-.hero-visual{display:flex;flex-direction:column;align-items:center;gap:24px;position:relative;z-index:1}
-.hero-photo{width:320px;height:320px;border-radius:50%;object-fit:cover;object-position:top;border:1px solid var(--line-strong);box-shadow:0 0 0 8px var(--panel-1),0 0 0 9px var(--line);filter:grayscale(1) contrast(1.05)}
-.hero-photo-placeholder{width:320px;height:320px;border-radius:50%;background:var(--panel-1);border:1px dashed var(--line-strong);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--text-3);font-size:13px}
-.hero-dif-text{border-top:1px solid var(--line);padding-top:20px;width:100%}
-.hero-dif-h3{font-size:clamp(22px,2.2vw,28px);font-weight:800;letter-spacing:-0.03em;line-height:1.1;margin:4px 0 10px}
-.hero-dif-p{font-size:15px;color:var(--text-2);line-height:1.6}
+.hero-visual{display:flex;justify-content:center;position:relative;z-index:1}
 
 /* Secciones */
 section{padding:72px var(--gutter)}
@@ -302,30 +291,8 @@ h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;letter-spacing:-0.03em;line-
 .dif-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .dif-card{background:var(--bg-field);border:1px solid var(--line);border-radius:12px;padding:22px;transition:border-color .2s var(--ease)}
 .dif-card:hover{border-color:var(--line-strong)}
-.dif-icon{display:none}
 .dif-card h3{font-size:19px;font-weight:700;letter-spacing:-0.02em;line-height:1.2;margin-bottom:8px}
 .dif-card p{font-size:14px;color:var(--text-2);line-height:1.6}
-
-/* Servicios */
-.servicios-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:40px}
-.servicio-card{background:var(--panel-1);border:1px solid var(--line);border-radius:12px;padding:28px;transition:border-color .2s var(--ease);position:relative;display:flex;flex-direction:column}
-.servicio-card:hover{border-color:var(--line-strong)}
-.servicio-card h3 a{color:inherit;text-decoration:none}
-.servicio-card h3 a:hover{color:var(--accent)}
-.servicio-ver-cat{display:inline-flex;margin-top:16px;font-family:var(--font-mono);font-size:12.5px;font-weight:600;color:var(--accent);text-decoration:none}
-.servicio-ver-cat:hover{text-decoration:underline}
-.servicio-num{font-family:var(--font-mono);font-variant-numeric:tabular-nums;font-size:12px;font-weight:700;letter-spacing:0.1em;color:var(--accent);margin-bottom:18px}
-.servicio-num::before{content:'// '}
-.servicio-card h3{font-size:19px;font-weight:700;letter-spacing:-0.02em;line-height:1.2;margin-bottom:10px}
-.servicio-card p{font-size:15px;color:var(--text-2);line-height:1.6}
-.servicio-card ul{list-style:none;margin-top:20px;display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
-.servicio-card ul li{font-size:14px;color:var(--text);display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
-.servicio-card ul li:last-child{border-bottom:none;padding-bottom:0}
-.servicio-card ul li::before{content:'→';font-family:var(--font-mono);color:var(--accent);flex-shrink:0}
-.servicio-card ul li a{color:inherit;text-decoration:none}
-.servicio-card ul li a:hover{color:var(--accent);text-decoration:underline}
-.servicio-popular{position:absolute;top:24px;right:24px;font-family:var(--font-mono);font-size:11.5px;font-weight:500;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);border-radius:999px;padding:3px 10px}
-.servicio-icon{display:none}
 
 /* Industrias */
 .industrias{background:var(--bg-field);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -335,28 +302,6 @@ h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;letter-spacing:-0.03em;line-
 .ind-icon{display:none}
 .ind-card h3{font-size:19px;font-weight:700;letter-spacing:-0.02em;line-height:1.2;margin-bottom:6px}
 .ind-card p{font-family:var(--font-mono);font-size:12px;color:var(--text-3);line-height:1.6}
-
-/* Portfolio */
-.portfolio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:40px}
-.proyecto-card{background:var(--panel-1);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .2s var(--ease),transform .2s var(--ease);text-decoration:none;display:block;color:inherit}
-a.proyecto-card:hover{border-color:var(--line-strong);transform:translateY(-2px)}
-.proyecto-preview{height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:28px 24px 20px;position:relative;background:linear-gradient(180deg,var(--panel-2),var(--panel-1));border-bottom:1px solid var(--line)}
-.proyecto-preview::before{content:'';position:absolute;top:0;left:0;right:0;height:28px;border-bottom:1px solid var(--line);background:
-  radial-gradient(circle at 16px 14px,#F0605A 4px,transparent 4.5px),
-  radial-gradient(circle at 31px 14px,#F4BE3B 4px,transparent 4.5px),
-  radial-gradient(circle at 46px 14px,#43C74A 4px,transparent 4.5px)}
-.preview-title{font-family:var(--font-display);font-size:28px;font-weight:800;letter-spacing:-0.03em;line-height:1.02;color:var(--text);text-align:center;margin-top:14px}
-.preview-meta{font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-3)}
-.preview-meta::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px var(--accent);margin-right:8px;vertical-align:1px}
-.preview-meta.is-wip::before{background:var(--amber);box-shadow:none}
-.proyecto-body{padding:22px}
-.proyecto-tag{margin-bottom:12px}
-.proyecto-body h3{font-size:19px;font-weight:700;letter-spacing:-0.02em;line-height:1.2;margin-bottom:8px}
-.proyecto-body p{font-size:14px;color:var(--text-2);line-height:1.6}
-.proyecto-footer{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
-.proyecto-placeholder{background:transparent;border:1px dashed var(--line-strong);border-radius:12px;padding:32px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:200px}
-.placeholder-plus{font-family:var(--font-mono);font-size:28px;color:var(--text-3);line-height:1}
-.proyecto-placeholder p{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-3)}
 
 /* Proceso */
 .proceso{background:var(--bg-field);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -405,8 +350,6 @@ a.proyecto-card:hover{border-color:var(--line-strong);transform:translateY(-2px)
   .hero-content{text-align:center}
   .hero-desc{margin-left:auto;margin-right:auto}
   .hero-actions{justify-content:center}
-  .hero-photo,.hero-photo-placeholder{width:170px;height:170px}
-  .hero-dif-text{display:none}
   .proceso-grid{grid-template-columns:1fr 1fr}
   .proceso-grid::before{display:none}
   .nav-links{display:none}
@@ -415,10 +358,7 @@ a.proyecto-card:hover{border-color:var(--line-strong);transform:translateY(-2px)
   .contacto-box p,.contacto-links{margin-left:20px;margin-right:20px}
 }
 @media(max-width:560px){
-  .ind-grid,.proceso-grid,.servicios-grid,.portfolio-grid{grid-template-columns:1fr}
-  .portfolio-grid{grid-template-columns:1fr}
-  .hero-trust{gap:18px}
-  .trust-divider{display:none}
+  .ind-grid,.proceso-grid{grid-template-columns:1fr}
   .contacto-header{flex-direction:column}
   .contacto-box h2.contacto-title{text-align:center}
   .btn-whatsapp{width:calc(100% - 40px);justify-content:center}
@@ -429,6 +369,10 @@ a.proyecto-card:hover{border-color:var(--line-strong);transform:translateY(-2px)
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N9XLDFCS" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
+
+<div class="blob blob-amber" aria-hidden="true" style="top:420px"></div>
+<div class="blob blob-red" aria-hidden="true" style="top:2500px"></div>
+<div class="blob blob-amber2" aria-hidden="true" style="bottom:200px"></div>
 
 <nav>
   <a href="#" class="nav-logo"><img src="/logo-mark.svg" alt="" width="38" height="18" class="nav-logo-mark">Jhony Escobar</a>
@@ -533,32 +477,102 @@ a.proyecto-card:hover{border-color:var(--line-strong);transform:translateY(-2px)
   </div>
 
   <div class="hero-visual">
-    <img src="data-analytics-bussines-jhony-escobar.jpg" alt="Jhony Escobar, consultor de Data Analytics en Granada" class="hero-photo" width="800" height="800" fetchpriority="high" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-    <div class="hero-photo-placeholder" style="display:none">
-      <span style="font-size:2.5rem">👤</span>
-      <span>Foto de perfil</span>
-    </div>
-    <div class="hero-dif-text">
-      <div class="section-tag">Por qué soy diferente</div>
-      <h2 class="hero-dif-h3">No solo soy técnico.<br>Entiendo <em>el negocio.</em></h2>
-      <p class="hero-dif-p">He trabajado en producción, finanzas y comercial. Sé qué preguntas hace cada área y qué datos necesita para tomar mejores decisiones.</p>
+    <div class="hero-card app-window">
+      <div class="hero-card-body">
+        <div class="hero-card-id">
+          <img src="data-analytics-bussines-jhony-escobar.jpg" alt="Jhony Escobar" class="hero-card-photo" width="52" height="52" fetchpriority="high" onerror="this.style.display='none'">
+          <div><b>Jhony Escobar</b><span>Consultor Data Analytics · Granada</span></div>
+        </div>
+        <div class="hero-bars">
+          <i style="height:38%"></i><i style="height:62%"></i><i style="height:48%"></i><i style="height:80%"></i><i style="height:55%"></i><i style="height:70%"></i>
+        </div>
+        <div class="tile-row">
+          <div class="tile"><b>+15</b><span>Años exp.</span></div>
+          <div class="tile"><b>3</b><span>Áreas negocio</span></div>
+          <div class="tile"><b>+200</b><span>Apps y plantillas</span></div>
+        </div>
+      </div>
     </div>
   </div>
+</section>
 
-  <div class="hero-trust">
-    <div class="trust-item">
-      <span class="trust-num">+15</span>
-      <span class="trust-label">Años de experiencia</span>
+<div class="quicknav">
+  <div class="quicknav-row">
+    <ul class="quicknav-links">
+      <li><a href="#overview">Visión general</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#portfolio">Casos reales</a></li>
+      <li><a href="#proceso">Cómo trabajo</a></li>
+      <li><a href="#faq">Preguntas</a></li>
+    </ul>
+    <a href="#contacto" class="btn-primary">Hablemos</a>
+  </div>
+</div>
+
+<section id="overview">
+  <div class="section-tag">Visión general</div>
+  <h2>No solo soy técnico. <em>Entiendo el negocio.</em></h2>
+  <p class="section-lead">He trabajado en producción, finanzas y comercial. Sé qué preguntas hace cada área y qué datos necesita para tomar mejores decisiones.</p>
+  <div class="overview-grid">
+    <div class="overview-card">
+      <div class="overview-visual">
+        <div class="dot-row"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+        <div class="panel-label">Reparto por categoría</div>
+        <div class="mini-stack">
+          <i style="width:28%;background:var(--accent)"></i>
+          <i style="width:31%;background:var(--amber)"></i>
+          <i style="width:26%;background:var(--text-3)"></i>
+          <i style="width:15%;background:var(--line-strong)"></i>
+        </div>
+        <div class="tile-row">
+          <div class="tile"><b>4</b><span>Categorías</span></div>
+          <div class="tile"><b>17</b><span>Servicios</span></div>
+        </div>
+      </div>
+      <div class="overview-body">
+        <h3>¿Qué hago?</h3>
+        <p>Dashboards, automatizaciones y apps que convierten datos en decisiones, en 4 categorías de servicio.</p>
+        <a href="#servicios" class="link">Ver servicios →</a>
+      </div>
     </div>
-    <div class="trust-divider"></div>
-    <div class="trust-item">
-      <span class="trust-num">3</span>
-      <span class="trust-label">Áreas de negocio</span>
+    <div class="overview-card">
+      <div class="overview-visual">
+        <div class="dot-row"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+        <div class="panel-label">Diagnóstico → Entrega</div>
+        <div class="mini-steps">
+          <div class="pt done">1</div><div class="seg"></div>
+          <div class="pt done">2</div><div class="seg"></div>
+          <div class="pt on">3</div><div class="seg"></div>
+          <div class="pt">4</div>
+        </div>
+        <div class="tile-row">
+          <div class="tile"><b>4</b><span>Pasos</span></div>
+          <div class="tile"><b>100%</b><span>Con formación</span></div>
+        </div>
+      </div>
+      <div class="overview-body">
+        <h3>Cómo trabajo</h3>
+        <p>Diagnóstico, propuesta, desarrollo con entregas parciales y formación incluida en la entrega.</p>
+        <a href="#proceso" class="link">Ver el proceso →</a>
+      </div>
     </div>
-    <div class="trust-divider"></div>
-    <div class="trust-item">
-      <span class="trust-num">+200</span>
-      <span class="trust-label">Plantillas y apps creadas</span>
+    <div class="overview-card">
+      <div class="overview-visual">
+        <div class="dot-row"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+        <div class="panel-label">Ventas · ecommerce real</div>
+        <svg class="mini-line" viewBox="0 0 200 46" preserveAspectRatio="none">
+          <polyline points="0,36 33,30 66,32 100,18 133,22 166,10 194,7" fill="none" stroke="var(--amber)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="tile-row">
+          <div class="tile"><b>3</b><span>Sectores</span></div>
+          <div class="tile"><b>+8%</b><span>Resultado real</span></div>
+        </div>
+      </div>
+      <div class="overview-body">
+        <h3>Casos reales</h3>
+        <p>Resultados medibles en hostelería, instalaciones deportivas y ecommerce.</p>
+        <a href="#portfolio" class="link">Ver portfolio →</a>
+      </div>
     </div>
   </div>
 </section>
@@ -590,22 +604,18 @@ a.proyecto-card:hover{border-color:var(--line-strong);transform:translateY(-2px)
 <section class="diferencial" id="diferencial">
   <div class="dif-grid">
     <div class="dif-card">
-      <div class="dif-icon">🏭</div>
       <h3>Experiencia en producción</h3>
       <p>KPIs operativos, control de procesos, eficiencia productiva y análisis de cuellos de botella desde dentro.</p>
     </div>
     <div class="dif-card">
-      <div class="dif-icon">💰</div>
       <h3>Visión financiera</h3>
       <p>Modelos de costes, análisis de rentabilidad, forecasting y reporting financiero que los CFOs entienden.</p>
     </div>
     <div class="dif-card">
-      <div class="dif-icon">📈</div>
       <h3>Mentalidad comercial</h3>
       <p>Análisis de ventas, segmentación de clientes, pipeline y dashboards orientados a resultados comerciales.</p>
     </div>
     <div class="dif-card">
-      <div class="dif-icon">⚡</div>
       <h3>Soluciones que se usan</h3>
       <p>No entrego informes. Entrego herramientas que tu equipo adopta y usa cada día para tomar decisiones.</p>
     </div>
@@ -616,63 +626,97 @@ a.proyecto-card:hover{border-color:var(--line-strong);transform:translateY(-2px)
   <div class="section-tag">Qué ofrezco</div>
   <h2>Servicios de <em>consultoría y datos</em></h2>
   <p class="section-lead">Desde el análisis hasta la automatización completa. Para empresas que quieren crecer basándose en datos. <a href="/servicios/" style="color:var(--accent);text-decoration:underline">Ver catálogo completo de servicios →</a></p>
-  <div class="servicios-grid">
-    <div class="servicio-card">
-      <div class="servicio-num">01</div>
-      <div class="servicio-card-body">
-        <h3><a href="/servicios/marketing-digital/">Marketing Digital</a></h3>
-        <p>Presencia digital que convierte y se puede medir: desde crear tu web hasta optimizar las campañas que te traen clientes.</p>
-        <ul>
-          <li><a href="/servicios/marketing-digital/creacion-paginas-web/">Creación de Páginas Web</a></li>
-          <li><a href="/servicios/marketing-digital/campanas-shopping/">Campañas Shopping</a></li>
-          <li><a href="/servicios/marketing-digital/optimizacion-tecnica-web/">Optimización Técnica de Proyectos Web</a></li>
-          <li><a href="/servicios/marketing-digital/seo-local/">SEO Local</a></li>
-        </ul>
-        <a href="/servicios/marketing-digital/" class="servicio-ver-cat">Ver categoría →</a>
+  <div class="servicios-zz">
+    <div class="zz-row">
+      <div class="zz-text">
+        <div class="zz-num">01 · Marketing Digital</div>
+        <h3><a href="/servicios/marketing-digital/" style="color:inherit;text-decoration:none">Presencia digital que convierte y se puede medir</a></h3>
+        <p>Desde crear tu web hasta optimizar las campañas que te traen clientes.</p>
+        <div class="zz-tags">
+          <a href="/servicios/marketing-digital/creacion-paginas-web/">Creación de Páginas Web</a>
+          <a href="/servicios/marketing-digital/campanas-shopping/">Campañas Shopping</a>
+          <a href="/servicios/marketing-digital/optimizacion-tecnica-web/">Optimización Técnica Web</a>
+          <a href="/servicios/marketing-digital/seo-local/">SEO Local</a>
+        </div>
+        <a href="/servicios/marketing-digital/" class="zz-link">Ver categoría →</a>
+      </div>
+      <div class="zz-visual">
+        <div class="dot-row"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+        <div class="mini-bar" style="width:70%"></div><div class="mini-bar b" style="width:45%"></div><div class="mini-bar" style="width:55%"></div>
+        <div class="tile-row">
+          <div class="tile"><b>+8%</b><span>Ventas</span></div>
+          <div class="tile"><b>−7%</b><span>Inv. publicitaria</span></div>
+        </div>
       </div>
     </div>
-    <div class="servicio-card">
-      <div class="servicio-num">02</div>
-      <div class="servicio-card-body">
-        <h3><a href="/servicios/aplicaciones-y-plantillas/">Aplicaciones y Plantillas</a></h3>
-        <p>Herramientas a medida, sin programar desde cero: apps en AppSheet y plantillas Excel para los procesos que hoy gestionas a mano.</p>
-        <ul>
-          <li><a href="/servicios/aplicaciones-y-plantillas/apps-inventario/">Apps de Inventario</a></li>
-          <li><a href="/servicios/aplicaciones-y-plantillas/app-facturacion/">App de Facturación</a></li>
-          <li><a href="/servicios/aplicaciones-y-plantillas/app-plan-negocio/">App Plan de Negocio</a></li>
-          <li><a href="/servicios/aplicaciones-y-plantillas/app-conciliador-bancario/">App Conciliador Bancario</a></li>
-          <li><a href="/servicios/aplicaciones-y-plantillas/plantillas-excel/">Plantillas Excel</a></li>
-        </ul>
-        <a href="/servicios/aplicaciones-y-plantillas/" class="servicio-ver-cat">Ver categoría →</a>
+
+    <div class="zz-row rev">
+      <div class="zz-text">
+        <div class="zz-num">02 · Aplicaciones y Plantillas</div>
+        <h3><a href="/servicios/aplicaciones-y-plantillas/" style="color:inherit;text-decoration:none">Herramientas a medida, sin programar desde cero</a></h3>
+        <p>Apps en AppSheet y plantillas Excel para los procesos que hoy gestionas a mano.</p>
+        <div class="zz-tags">
+          <a href="/servicios/aplicaciones-y-plantillas/apps-inventario/">Apps de Inventario</a>
+          <a href="/servicios/aplicaciones-y-plantillas/app-facturacion/">App de Facturación</a>
+          <a href="/servicios/aplicaciones-y-plantillas/app-plan-negocio/">App Plan de Negocio</a>
+          <a href="/servicios/aplicaciones-y-plantillas/app-conciliador-bancario/">Conciliador Bancario</a>
+          <a href="/servicios/aplicaciones-y-plantillas/plantillas-excel/">Plantillas Excel</a>
+        </div>
+        <a href="/servicios/aplicaciones-y-plantillas/" class="zz-link">Ver categoría →</a>
+      </div>
+      <div class="zz-visual">
+        <div class="dot-row"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+        <div class="mini-bar" style="width:60%"></div><div class="mini-bar b" style="width:38%"></div><div class="mini-bar" style="width:72%"></div>
+        <div class="tile-row">
+          <div class="tile"><b>9</b><span>Módulos ERP</span></div>
+          <div class="tile"><b>Móvil</b><span>AppSheet</span></div>
+        </div>
       </div>
     </div>
-    <div class="servicio-card">
-      <div class="servicio-num">03</div>
-      <div class="servicio-card-body">
-        <h3><a href="/servicios/automatizaciones/">Automatizaciones</a></h3>
-        <p>Elimina tareas manuales y repetitivas con macros, scripts y workflows que trabajan mientras tú te enfocas en el negocio.</p>
-        <ul>
-          <li><a href="/servicios/automatizaciones/carruseles-instagram/">Máquina de Carruseles en Instagram</a></li>
-          <li><a href="/servicios/automatizaciones/chatbots-whatsapp-ia/">Chatbots de WhatsApp con IA</a></li>
-          <li><a href="/servicios/automatizaciones/automatizacion-reportes/">Automatización de Reportes</a></li>
-          <li><a href="/servicios/automatizaciones/vba-excel-macros/">VBA Excel (Macros)</a></li>
-          <li><a href="/servicios/automatizaciones/web-scraping/">Web Scraping</a></li>
-        </ul>
-        <a href="/servicios/automatizaciones/" class="servicio-ver-cat">Ver categoría →</a>
+
+    <div class="zz-row">
+      <div class="zz-text">
+        <div class="zz-num">03 · Automatizaciones</div>
+        <h3><a href="/servicios/automatizaciones/" style="color:inherit;text-decoration:none">Elimina tareas manuales y repetitivas</a></h3>
+        <p>Macros, scripts y workflows que trabajan mientras tú te enfocas en el negocio.</p>
+        <div class="zz-tags">
+          <a href="/servicios/automatizaciones/carruseles-instagram/">Carruseles Instagram</a>
+          <a href="/servicios/automatizaciones/chatbots-whatsapp-ia/">Chatbots WhatsApp IA</a>
+          <a href="/servicios/automatizaciones/automatizacion-reportes/">Automatización de Reportes</a>
+          <a href="/servicios/automatizaciones/vba-excel-macros/">VBA Excel</a>
+          <a href="/servicios/automatizaciones/web-scraping/">Web Scraping</a>
+        </div>
+        <a href="/servicios/automatizaciones/" class="zz-link">Ver categoría →</a>
+      </div>
+      <div class="zz-visual">
+        <div class="dot-row"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+        <div class="mini-bar" style="width:80%"></div><div class="mini-bar b" style="width:50%"></div><div class="mini-bar" style="width:40%"></div>
+        <div class="tile-row">
+          <div class="tile"><b>+200</b><span>Apps y plantillas</span></div>
+          <div class="tile"><b>n8n</b><span>Workflows</span></div>
+        </div>
       </div>
     </div>
-    <div class="servicio-card">
-      <span class="servicio-popular">Más demandado</span>
-      <div class="servicio-num">04</div>
-      <div class="servicio-card-body">
-        <h3><a href="/servicios/dashboards-y-business-intelligence/">Dashboards y Business Intelligence</a></h3>
-        <p>Convierte tus datos en decisiones: dashboards ejecutivos, cultura data-driven y reporting de marketing centralizado.</p>
-        <ul>
-          <li><a href="/servicios/dashboards-y-business-intelligence/dashboard-de-negocios/">Dashboard de Negocios</a></li>
-          <li><a href="/servicios/dashboards-y-business-intelligence/implementacion-data-driven/">Implementación Data Driven</a></li>
-          <li><a href="/servicios/dashboards-y-business-intelligence/reporting-marketing-ads/">Reporting de Marketing ADS</a></li>
-        </ul>
-        <a href="/servicios/dashboards-y-business-intelligence/" class="servicio-ver-cat">Ver categoría →</a>
+
+    <div class="zz-row rev">
+      <div class="zz-text">
+        <div class="zz-num">04 · Dashboards y Business Intelligence<span class="zz-badge">Más demandado</span></div>
+        <h3><a href="/servicios/dashboards-y-business-intelligence/" style="color:inherit;text-decoration:none">Convierte tus datos en decisiones</a></h3>
+        <p>Dashboards ejecutivos, cultura data-driven y reporting de marketing centralizado.</p>
+        <div class="zz-tags">
+          <a href="/servicios/dashboards-y-business-intelligence/dashboard-de-negocios/">Dashboard de Negocios</a>
+          <a href="/servicios/dashboards-y-business-intelligence/implementacion-data-driven/">Implementación Data Driven</a>
+          <a href="/servicios/dashboards-y-business-intelligence/reporting-marketing-ads/">Reporting Marketing ADS</a>
+        </div>
+        <a href="/servicios/dashboards-y-business-intelligence/" class="zz-link">Ver categoría →</a>
+      </div>
+      <div class="zz-visual">
+        <div class="dot-row"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+        <div class="mini-bar" style="width:90%"></div><div class="mini-bar b" style="width:65%"></div><div class="mini-bar" style="width:75%"></div>
+        <div class="tile-row">
+          <div class="tile"><b>4</b><span>KPIs ejecutivos</span></div>
+          <div class="tile"><b>Auto</b><span>Actualización</span></div>
+        </div>
       </div>
     </div>
   </div>
@@ -696,58 +740,77 @@ a.proyecto-card:hover{border-color:var(--line-strong);transform:translateY(-2px)
   <div class="section-tag">Portfolio</div>
   <h2>Proyectos <em>reales</em></h2>
   <p class="section-lead">Casos de uso concretos con impacto medible en el negocio. <a href="/portfolio/" style="color:var(--accent);text-decoration:underline">Ver portfolio completo →</a></p>
-  <div class="portfolio-grid">
-    <a href="/portfolio/dream-resort-hotels/" class="proyecto-card">
-      <div class="proyecto-preview">
-        <span class="preview-title">Dream Resort<br>Hotels</span>
-        <span class="preview-meta">Hostelería · Tableau</span>
-      </div>
-      <div class="proyecto-body">
-        <span class="proyecto-tag tag-powerbi">Tableau · Hostelería</span>
-        <h3>Dashboard de gestión hotelera</h3>
-        <p>KPIs ejecutivos para la dirección de una cadena hotelera con actualización automática y toma de decisiones en tiempo real.</p>
-        <div class="proyecto-footer">
-          <span class="tech-badge">Tableau</span>
-          <span class="tech-badge">Excel</span>
-          <span class="tech-badge">KPIs Hoteleros</span>
+  <div class="casos-grid">
+    <div class="caso-slide">
+      <div class="caso-visual">
+        <div class="dot-row"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+        <div class="caso-title">Dream Resort<br>Hotels</div>
+        <svg class="mini-line" viewBox="0 0 200 46" preserveAspectRatio="none">
+          <polyline points="0,30 28,20 56,26 84,14 112,18 140,8 168,16 200,6" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="zz-tags"><span>Ocupación</span><span>RevPAR</span><span>ADR</span><span>Rentabilidad</span></div>
+        <div class="caso-stat-row">
+          <div class="caso-stat"><b>4</b><span>KPIs ejecutivos</span></div>
+          <div class="caso-stat"><b>Auto</b><span>Actualización</span></div>
         </div>
       </div>
-    </a>
-    <a href="/portfolio/control-piscinas/" class="proyecto-card">
-      <div class="proyecto-preview">
-        <span class="preview-title">Control<br>Piscinas</span>
-        <span class="preview-meta">Deportes · AppSheet</span>
-      </div>
-      <div class="proyecto-body">
-        <span class="proyecto-tag tag-appsheet">AppSheet · Deportes</span>
-        <h3>Sistema ERP para instalaciones deportivas</h3>
-        <p>ERP móvil completo con gestión de inscripciones, tienda, stock y dashboard gerencial en Looker Studio para el control operativo en tiempo real.</p>
-        <div class="proyecto-footer">
-          <span class="tech-badge">AppSheet</span>
-          <span class="tech-badge">Google Sheets</span>
-          <span class="tech-badge">Looker Studio</span>
-        </div>
-      </div>
-    </a>
-    <div class="proyecto-card">
-      <div class="proyecto-preview">
-        <span class="preview-title">Próximo<br>proyecto</span>
-        <span class="preview-meta is-wip">En desarrollo</span>
-      </div>
-      <div class="proyecto-body">
-        <span class="proyecto-tag tag-excel">Excel VBA</span>
-        <h3>Automatización de reportes financieros</h3>
-        <p>Macro que genera el reporte mensual de P&L en 30 segundos, eliminando 4 horas de trabajo manual cada mes.</p>
-        <div class="proyecto-footer">
-          <span class="tech-badge">Excel</span>
-          <span class="tech-badge">VBA</span>
-          <span class="tech-badge">Power Query</span>
-        </div>
+      <div class="caso-body">
+        <div class="meta-label">Tableau · Hostelería</div>
+        <p>Dashboard ejecutivo para una cadena hotelera, con KPIs de ocupación, RevPAR, ADR, satisfacción de los clientes y rentabilidad por establecimiento, con actualización automática y acceso inmediato para la toma de decisiones.</p>
+        <div class="zz-tags"><span>Tableau</span><span>Excel</span><span>KPIs Hoteleros</span></div>
+        <a href="/portfolio/dream-resort-hotels/" class="zz-link">Ver el caso completo →</a>
       </div>
     </div>
-    <div class="proyecto-placeholder">
-      <div class="placeholder-plus">+</div>
-      <p>Más proyectos próximamente</p>
+
+    <div class="caso-slide">
+      <div class="caso-visual caso-visual-row">
+        <div class="phone-mock">
+          <div class="ph-row on"><span class="ph-dot"></span><span class="ph-bar" style="width:70%"></span></div>
+          <div class="ph-row"><span class="ph-dot"></span><span class="ph-bar" style="width:55%"></span></div>
+          <div class="ph-row"><span class="ph-dot"></span><span class="ph-bar" style="width:62%"></span></div>
+          <div class="ph-row"><span class="ph-dot"></span><span class="ph-bar" style="width:40%"></span></div>
+        </div>
+        <div>
+          <div class="caso-title">Control<br>Piscinas</div>
+          <div class="zz-tags" style="margin-top:12px"><span>Facturación</span><span>Tienda</span><span>Inventario</span></div>
+          <div class="caso-stat-row" style="margin-top:14px">
+            <div class="caso-stat"><b>9</b><span>Módulos ERP</span></div>
+            <div class="caso-stat"><b>Móvil</b><span>AppSheet</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="caso-body">
+        <div class="meta-label">AppSheet · Deportes</div>
+        <p>ERP móvil completo en AppSheet para instalaciones deportivas, con inscripciones, tienda e inventario, además de un dashboard gerencial en Looker Studio para el control operativo en tiempo real.</p>
+        <div class="zz-tags"><span>AppSheet</span><span>Google Sheets</span><span>Looker Studio</span></div>
+        <a href="/portfolio/control-piscinas/" class="zz-link">Ver el caso completo →</a>
+      </div>
+    </div>
+
+    <div class="caso-slide">
+      <div class="caso-visual caso-visual-row">
+        <div>
+          <div class="rfm-grid">
+            <i style="opacity:.25"></i><i style="opacity:.5"></i><i style="opacity:.3"></i>
+            <i style="opacity:.6"></i><i style="opacity:1"></i><i style="opacity:.45"></i>
+            <i style="opacity:.3"></i><i style="opacity:.55"></i><i style="opacity:.2"></i>
+          </div>
+          <div class="panel-label" style="margin-top:8px">RFM · Pareto</div>
+        </div>
+        <div>
+          <div class="caso-title">Perfumerías<br>Coqueteo</div>
+          <div class="caso-stat-row" style="margin-top:14px">
+            <div class="caso-stat"><b>+8%</b><span>Ventas</span></div>
+            <div class="caso-stat"><b>−7%</b><span>Inv. publicitaria</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="caso-body">
+        <div class="meta-label">Google Shopping · Ecommerce</div>
+        <p>Como Ecommerce Manager Junior en Perfumerías Coqueteo, apliqué segmentación RFM y análisis Pareto en las campañas de Shopping de un ecommerce real de más de 1M€ de facturación anual.</p>
+        <div class="zz-tags"><span>Google Shopping</span><span>RFM</span><span>Pareto</span></div>
+        <a href="/servicios/marketing-digital/caso-ecommerce-shopping/" class="zz-link">Ver el caso completo →</a>
+      </div>
     </div>
   </div>
 </section>
