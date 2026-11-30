@@ -272,7 +272,7 @@ a.proyecto-card:hover{border-color:var(--line-strong);transform:translateY(-2px)
 /* Medios círculos decorativos (se colocan como <div class="blob blob-X"> justo
    tras el <body>; requieren que el ancestro tenga position:relative — body ya
    lo tiene). La animación ya queda anulada por la regla reduced-motion de abajo. */
-.blob{position:absolute;border-radius:50%;pointer-events:none;z-index:0;filter:blur(2px)}
+.blob{position:absolute;border-radius:50%;pointer-events:none;z-index:0}
 .blob-amber{width:460px;height:460px;right:-210px;top:360px;background:radial-gradient(circle at 35% 35%,rgba(242,184,75,.46),rgba(242,184,75,.07) 60%,transparent 72%);animation:blobDriftA 22s ease-in-out infinite}
 .blob-red{width:340px;height:340px;left:-170px;background:radial-gradient(circle at 60% 40%,rgba(242,86,91,.38),rgba(242,86,91,.06) 60%,transparent 72%);animation:blobDriftB 26s ease-in-out infinite}
 .blob-amber2{width:280px;height:280px;right:-130px;background:radial-gradient(circle at 40% 40%,rgba(242,184,75,.34),rgba(242,184,75,.05) 60%,transparent 72%);animation:blobDriftA 19s ease-in-out infinite reverse}
