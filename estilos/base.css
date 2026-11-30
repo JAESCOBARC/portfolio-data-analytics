@@ -284,8 +284,8 @@ section,.hero,.quicknav,.landing-hero,footer,nav{position:relative;z-index:1}
 /* Vocabulario de mini-panel tipo "ventana de app" con gráfico y etiquetas */
 .dot-row{display:flex;gap:6px;margin-bottom:6px}
 .dot-row .dot{width:8px;height:8px;border-radius:50%;background:var(--line-strong)}
-.mini-bar{height:10px;border-radius:5px;background:var(--panel-3)}
-.mini-bar.b{background:var(--accent-soft);border:1px solid var(--accent-border)}
+.zz-chart{display:flex;align-items:flex-end;gap:8px;flex:1;min-height:70px}
+.zz-chart i{flex:1;border-radius:5px 5px 0 0;background:linear-gradient(180deg,var(--accent),var(--accent-dark));opacity:.85}
 .tile-row{display:flex;gap:10px;margin-top:auto}
 .tile-row .tile{flex:1;background:var(--bg-field);border:1px solid var(--line);border-radius:10px;padding:14px}
 .tile-row .tile b{font-family:var(--font-mono);color:var(--accent);font-size:18px;font-variant-numeric:tabular-nums}
