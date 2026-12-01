@@ -338,10 +338,10 @@ section,.hero,.quicknav,.landing-hero,footer,nav{position:relative;z-index:1}
 .zz-row{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .zz-row.rev .zz-visual{order:2}
 .zz-visual{aspect-ratio:4/3;border-radius:16px;border:1px solid var(--line);background:linear-gradient(160deg,var(--panel-2),var(--panel-1));position:relative;overflow:hidden;padding:24px;display:flex;flex-direction:column;gap:10px}
-.zz-visual.img{padding:0}
-.zz-visual.img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.zz-visual.img .tile-row{position:relative;z-index:1;margin:auto 16px 16px}
-.zz-visual.img .tile-row .tile{background:rgba(8,12,16,.78);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-color:rgba(255,255,255,.14)}
+.zz-visual.img{padding:0;aspect-ratio:auto;display:flex;flex-direction:column}
+.zz-visual.img .zz-img-wrap{position:relative;aspect-ratio:4/3;overflow:hidden}
+.zz-visual.img .zz-img-wrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.zz-visual.img .tile-row{margin:0;padding:14px 16px 16px;border-top:1px solid var(--line)}
 .zz-num{font-family:var(--font-mono);font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--accent);margin-bottom:16px}
 .zz-num::before{content:'// '}
 .zz-text h3{font-size:24px;font-weight:800;letter-spacing:-.02em;margin-bottom:12px}
@@ -384,9 +384,10 @@ section,.hero,.quicknav,.landing-hero,footer,nav{position:relative;z-index:1}
 .hero-bars i{flex:1;background:linear-gradient(180deg,var(--accent),var(--accent-dark));border-radius:4px 4px 0 0;opacity:.85}
 
 /* Botón flotante de WhatsApp, inyectado por componentes/footer.js en todas las páginas */
-.float-wa{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:95;display:flex;align-items:center;gap:10px;background:var(--accent);color:var(--on-accent);border-radius:999px;padding:13px 20px 13px 14px;font-family:var(--font-body);font-size:13px;font-weight:700;box-shadow:0 14px 34px rgba(0,0,0,.45);border:1px solid var(--accent);text-decoration:none;transition:background .15s var(--ease),border-color .15s var(--ease)}
+.float-wa{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:95;display:flex;align-items:center;gap:10px;background:var(--accent);color:var(--on-accent);border-radius:999px;padding:13px 20px 13px 14px;font-family:var(--font-body);font-size:13px;font-weight:700;box-shadow:0 14px 34px rgba(0,0,0,.45);border:1px solid var(--accent);text-decoration:none;opacity:1;transition:background .15s var(--ease),border-color .15s var(--ease),opacity .2s var(--ease)}
 .float-wa svg{width:20px;height:20px;fill:var(--on-accent);flex-shrink:0}
 .float-wa:hover{background:var(--accent-hover);border-color:var(--accent-hover)}
+.float-wa.is-scrolling{opacity:.32;pointer-events:none}
 @media(max-width:560px){.float-wa span{display:none}.float-wa{padding:13px;border-radius:50%}}
 
 @media (prefers-reduced-motion:reduce){

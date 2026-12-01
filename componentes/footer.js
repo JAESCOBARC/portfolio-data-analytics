@@ -68,4 +68,16 @@
     );
 
   document.write(html + floatWa);
+
+  var waBtn = document.querySelector('.float-wa');
+  if (waBtn) {
+    var scrollTimer;
+    window.addEventListener('scroll', function () {
+      waBtn.classList.add('is-scrolling');
+      clearTimeout(scrollTimer);
+      scrollTimer = setTimeout(function () {
+        waBtn.classList.remove('is-scrolling');
+      }, 400);
+    }, { passive: true });
+  }
 })();
