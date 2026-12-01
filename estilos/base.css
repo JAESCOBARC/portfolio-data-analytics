@@ -284,32 +284,8 @@ section,.hero,.quicknav,.landing-hero,footer,nav{position:relative;z-index:1}
 /* Vocabulario de mini-panel tipo "ventana de app" con gráfico y etiquetas */
 .dot-row{display:flex;gap:6px;margin-bottom:6px}
 .dot-row .dot{width:8px;height:8px;border-radius:50%;background:var(--line-strong)}
-.zz-chart{display:flex;align-items:flex-end;gap:8px;flex:1;min-height:70px}
-.zz-chart i{flex:1;border-radius:5px 5px 0 0;background:linear-gradient(180deg,var(--accent),var(--accent-dark));opacity:.85}
 
-/* Buscador (Marketing Digital): resultado de búsqueda con un anuncio destacado */
-.search-mock{flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px}
-.search-bar{display:flex;align-items:center;gap:9px;background:var(--bg-field);border:1px solid var(--line-strong);border-radius:999px;padding:9px 16px;font-family:var(--font-mono);font-size:12px;color:var(--text-3)}
-.search-bar .search-ico{width:12px;height:12px;border:1.5px solid var(--text-3);border-radius:50%;position:relative;flex-shrink:0}
-.search-bar .search-ico::after{content:'';position:absolute;width:5px;height:1.5px;background:var(--text-3);right:-5px;bottom:0;transform:rotate(45deg);transform-origin:right}
-.search-result{display:flex;flex-direction:column;gap:6px;padding:10px 0 10px 12px;border-bottom:1px solid var(--line);border-left:2px solid transparent}
-.search-result.ad{border-left-color:var(--amber)}
-.search-result .res-tag{font-family:var(--font-mono);font-size:9px;font-weight:700;color:var(--amber);text-transform:uppercase;letter-spacing:.06em}
-.search-result .res-line{display:block;height:6px;border-radius:3px;background:var(--line-strong)}
-.search-result .res-line.b{background:var(--panel-3);width:55%}
-
-/* Flujo de automatización: nodos conectados verticalmente */
-.flow-mock{flex:1;display:flex;flex-direction:column;justify-content:center}
-.flow-node{display:flex;align-items:center;gap:10px;padding:11px 16px;background:var(--bg-field);border:1px solid var(--line-strong);border-radius:10px;font-family:var(--font-mono);font-size:11.5px;color:var(--text-2)}
-.flow-node.on{border-color:var(--accent);color:var(--text)}
-.flow-node .flow-dot{width:7px;height:7px;border-radius:50%;background:var(--text-3);flex-shrink:0}
-.flow-node.on .flow-dot{background:var(--accent);box-shadow:0 0 8px var(--accent)}
-.flow-line{width:2px;height:22px;background:var(--line-strong);margin-left:24px}
-
-/* Mini dashboard (Dashboards y BI): KPIs + gráfico, como widgets reales */
-.dash-mock{flex:1;display:flex;flex-direction:column;gap:12px}
-.dash-kpis{display:flex;gap:10px}
-.tile-row,.dash-kpis{display:flex;gap:10px}
+.tile-row{display:flex;gap:10px}
 .tile-row{margin-top:auto}
 .tile{flex:1;background:var(--bg-field);border:1px solid var(--line);border-radius:10px;padding:14px}
 .tile b{font-family:var(--font-mono);color:var(--accent);font-size:18px;font-variant-numeric:tabular-nums}
@@ -333,12 +309,7 @@ section,.hero,.quicknav,.landing-hero,footer,nav{position:relative;z-index:1}
 .phone-mock .ph-row.on .ph-bar{background:var(--accent-border)}
 .rfm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;width:62px;flex-shrink:0}
 .rfm-grid i{display:block;aspect-ratio:1;border-radius:2px;background:var(--accent)}
-.phone-mock.lg{width:180px;padding:14px}
-.phone-mock.lg .ph-row{padding:10px 8px}
-.phone-mock.lg .ph-row+.ph-row{margin-top:5px}
-.phone-mock.lg .ph-dot{width:7px;height:7px}
-.phone-mock.lg .ph-bar{height:8px}
-@media(max-width:480px){.phone-mock{width:92px}.rfm-grid{width:54px}.phone-mock.lg{width:150px}}
+@media(max-width:480px){.phone-mock{width:92px}.rfm-grid{width:54px}}
 
 /* Barra de anclas bajo el hero (patrón "jump nav" de Dynamics 365) */
 .quicknav{position:sticky;top:64px;z-index:90;background:var(--bg-field);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -367,6 +338,10 @@ section,.hero,.quicknav,.landing-hero,footer,nav{position:relative;z-index:1}
 .zz-row{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .zz-row.rev .zz-visual{order:2}
 .zz-visual{aspect-ratio:4/3;border-radius:16px;border:1px solid var(--line);background:linear-gradient(160deg,var(--panel-2),var(--panel-1));position:relative;overflow:hidden;padding:24px;display:flex;flex-direction:column;gap:10px}
+.zz-visual.img{padding:0}
+.zz-visual.img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.zz-visual.img .tile-row{position:relative;z-index:1;margin:auto 16px 16px}
+.zz-visual.img .tile-row .tile{background:rgba(8,12,16,.78);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-color:rgba(255,255,255,.14)}
 .zz-num{font-family:var(--font-mono);font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--accent);margin-bottom:16px}
 .zz-num::before{content:'// '}
 .zz-text h3{font-size:24px;font-weight:800;letter-spacing:-.02em;margin-bottom:12px}
